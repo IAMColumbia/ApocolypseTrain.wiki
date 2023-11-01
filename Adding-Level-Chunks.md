@@ -28,6 +28,11 @@ Now you have to change the integer ChunkVariations to one number higher, so it i
 
 Compile the BP_ChunkSpawner. Test the game and make sure your chunk spawns.
 
+Make sure the collision on floor objects of your chunk are set to WorldStatic, this is to keep enemies bodies from falling through the floor after they die. You may need to change the collision preset to Custom before you can edit this.
+
+![Screenshot 2023-10-31 225950](https://github.com/IAMColumbia/ApocolypseTrain/assets/76492881/fb6d262b-6fda-4485-bc19-5728f456bfdf)
+
+
 IMPORTANT:
 
 Before editing the chunk you created, let others know you are adding a new one and then commit the changes to chunkspawner. This is to avoid merge conflicts and to allow others to edit the chunk spawner BP while you work on your chunk. 
